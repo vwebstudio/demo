@@ -293,10 +293,8 @@ label.is-bad .err{display:block}
 @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 
 /* демо-сайти */
-:root{--demo:30px}
-.demo-bar{position:fixed;inset:0 0 auto;z-index:60;height:var(--demo);margin:0;display:flex;align-items:center;justify-content:center;padding:0 .5rem;background:var(--gold);color:var(--ink);font-size:.75rem;font-weight:800;white-space:nowrap;overflow:hidden}
+:root{--demo:0px}
 .header{top:var(--demo)}
-.header.is-solid{box-shadow:0 -30px 0 var(--ink)}
 html{scroll-padding-top:calc(var(--header) + var(--demo) + 12px)}
 .logo__name{max-width:min(46vw,18rem);overflow:hidden;text-overflow:ellipsis;font-size:.98rem;letter-spacing:.03em}
 .nav{gap:clamp(1rem,2vw,1.8rem)}
@@ -304,7 +302,6 @@ html{scroll-padding-top:calc(var(--header) + var(--demo) + 12px)}
 .hero{padding-top:calc(var(--header) + var(--demo) + 2rem)}
 .h1__name{display:block;overflow-wrap:anywhere}
 h1 em{font-size:clamp(1.43rem,.9rem + 2.6vw,2.95rem);line-height:1.2}
-.hero__note{margin-top:1.25rem;font-size:.75rem;color:rgb(255 255 255/.65)}
 .stats dd.stats__hours{font-size:clamp(1.45rem,1rem + 2vw,3rem);white-space:nowrap}
 .hours{margin:2rem 0}
 .hours div{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--line-dark)}
