@@ -24,7 +24,7 @@ button{cursor:pointer}
 .icon{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .container{width:100%;max-width:1240px;margin-inline:auto;padding-inline:var(--pad)}
 .ph{background:rgb(201 162 39/.18);outline:1px dashed rgb(201 162 39/.8);outline-offset:-1px;border-radius:4px;padding:0 .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.ph-badge{position:absolute;top:.75rem;left:.75rem;z-index:2;padding:.2rem .55rem;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:rgb(250 247 241/.92);border-radius:4px;pointer-events:none}
+.ph-badge{position:absolute;top:.75rem;left:.75rem;z-index:2;padding:.2rem .55rem;font-size:.6875rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:rgb(250 247 241/.92);border-radius:4px;pointer-events:none}
 .ph-badge--hero{top:calc(var(--header) + .75rem);left:auto;right:var(--pad)}
 
 /* buttons */
@@ -50,7 +50,7 @@ button{cursor:pointer}
 .logo__mark{width:38px;height:38px;flex:none;color:var(--gold);fill:none;stroke:currentColor}
 .logo__text{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
 .logo__name{font:600 1.05rem var(--head);letter-spacing:.1em}
-.logo__sub{margin-top:.3rem;font-size:.56rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.logo__sub{margin-top:.3rem;font-size:.6875rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 @media (max-width:359px){.logo__mark{display:none}}
 .nav{display:none}
 .nav ul{display:flex;gap:clamp(1rem,2vw,1.8rem)}
@@ -113,7 +113,7 @@ h1 em{display:block;margin-top:.12em;color:var(--gold)}
 h2{font:500 clamp(1.95rem,1.4rem + 2.6vw,3.25rem)/1.14 var(--head);letter-spacing:-.01em;text-wrap:balance}
 .head>p:last-child:not(.eyebrow){margin-top:1rem;color:var(--muted);text-wrap:pretty}
 h3{font-size:1.15rem;font-weight:800;line-height:1.3}
-.tag{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.tag{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
 
 /* services */
 .services{display:grid;gap:1.25rem}
@@ -260,7 +260,7 @@ label.is-bad .err{display:block}
 .contacts li div{display:flex;flex-direction:column}
 .contacts li div>span:first-child{font-size:.82rem;color:var(--muted)}
 .contacts li a,.contacts li b{font-weight:800;text-decoration:none}
-.map{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;min-height:340px;padding:2rem;text-align:center;border-radius:var(--radius);background:radial-gradient(circle at 50% 42%,rgb(201 162 39/.16) 0 60px,transparent 61px),repeating-linear-gradient(0deg,rgb(255 255 255/.05) 0 1px,transparent 1px 44px),repeating-linear-gradient(90deg,rgb(255 255 255/.05) 0 1px,transparent 1px 44px),var(--graphite);color:#fff;overflow:hidden}
+.map{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;min-height:340px;padding:2rem;text-align:center;border-radius:var(--radius);background:var(--graphite);color:#fff;overflow:hidden}
 .map .icon{width:44px;height:44px;color:var(--gold)}
 .map p{font:500 1.5rem var(--head)}
 .map small{color:var(--muted-dark)}
@@ -294,7 +294,7 @@ label.is-bad .err{display:block}
 
 /* демо-сайти */
 :root{--demo:30px}
-.demo-bar{position:fixed;inset:0 0 auto;z-index:60;height:var(--demo);margin:0;display:flex;align-items:center;justify-content:center;padding:0 .5rem;background:var(--gold);color:var(--ink);font-size:.72rem;font-weight:800;white-space:nowrap;overflow:hidden}
+.demo-bar{position:fixed;inset:0 0 auto;z-index:60;height:var(--demo);margin:0;display:flex;align-items:center;justify-content:center;padding:0 .5rem;background:var(--gold);color:var(--ink);font-size:.75rem;font-weight:800;white-space:nowrap;overflow:hidden}
 .header{top:var(--demo)}
 .header.is-solid{box-shadow:0 -30px 0 var(--ink)}
 html{scroll-padding-top:calc(var(--header) + var(--demo) + 12px)}
@@ -303,7 +303,7 @@ html{scroll-padding-top:calc(var(--header) + var(--demo) + 12px)}
 @media (min-width:1100px){.nav{display:flex}}
 .hero{padding-top:calc(var(--header) + var(--demo) + 2rem)}
 .h1__name{display:block;overflow-wrap:anywhere}
-h1 em{font-size:.62em;line-height:1.2}
+h1 em{font-size:clamp(1.43rem,.9rem + 2.6vw,2.95rem);line-height:1.2}
 .hero__note{margin-top:1.25rem;font-size:.75rem;color:rgb(255 255 255/.65)}
 .stats dd.stats__hours{font-size:clamp(1.45rem,1rem + 2vw,3rem);white-space:nowrap}
 .hours{margin:2rem 0}
@@ -318,3 +318,4 @@ h1 em{font-size:.62em;line-height:1.2}
 .request--book{grid-template-columns:1fr;max-width:46rem}
 .contacts li div b{display:block}
 .contacts__route{margin-top:1.75rem}
+.map.has-frame{background:var(--graphite)}
